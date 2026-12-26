@@ -1,0 +1,21 @@
+﻿# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Env & local secrets
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+appsettings.Local.json
+
+# .NET
+backend/bin/
+backend/obj/
+backend/publish/
+
+# Frontend / Node
+frontend/node_modules/
+frontend/dist/
